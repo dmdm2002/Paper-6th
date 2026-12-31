@@ -81,3 +81,7 @@ coverage, 양성/음성 평균, gap, ranking(동점 0.5)을 출력한다. 모든
 - [DINOv2](https://github.com/facebookresearch/dinov2)
 - [LightGlue](https://github.com/cvg/LightGlue) — CrossBlock의 projection/FFN 및 assignment 재사용
 - [Sem-MASt3R](https://openaccess.thecvf.com/content/ICCV2025W/CALIPOSE/html/Tenore_Sem-MASt3R_Semantically_Guided_Feature_Matching_with_MASt3R_ICCVW_2025_paper.html)
+
+## 사전 학습 모델 통합 확인
+
+`python smoke.py`는 CPU로 합성 평행 이동 쌍을 생성하고 사전 학습된 세 모델로 prepare, E0, D5 한 스텝, 저장 및 재로딩, 평가를 확인한다. 동일 쌍을 재사용하므로 일반화 성능 실험으로 해석하지 않는다. 임시 데이터는 종료 시 삭제한다.
