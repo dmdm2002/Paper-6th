@@ -4,3 +4,5 @@ numpy
 Pillow
 PyYAML
 lightglue @ git+https://github.com/cvg/LightGlue.git@5a650c444718caffc2669dc0094cde908f42dd73
+
+h5py>=3.8

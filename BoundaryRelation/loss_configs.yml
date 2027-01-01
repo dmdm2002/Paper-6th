@@ -1,0 +1,7 @@
+# L0-L4: additional loss weights. Baseline LR, seed, epochs from configs.yml.
+unmatched_weight: 0.5
+geo_weight: 0.01
+bias_weight: 0.001
+sampson_tau: 3.0
+depth_tolerance: 0.05
+depth_scale: 1.0
